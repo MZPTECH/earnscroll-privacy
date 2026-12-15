@@ -1,3 +1,7 @@
+---
+title: EarnScroll Privacy Policy
+---
+
 # EarnScroll Privacy Policy
 
 Effective date: 14 December 2026. Developer: Ibn Zahoor.
